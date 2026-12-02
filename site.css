@@ -53,6 +53,8 @@ h1, h2, h3 { font-family: var(--display); color: #fff; margin: 0; text-wrap: bal
 .game p { margin: 0; color: #c3ccf5; }
 .game-links { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; font-size: 16px; }
 .soon { border: 2px solid var(--cyan); color: var(--cyan); font-weight: 600; font-size: 14px; letter-spacing: 1.5px; padding: 10px 18px; border-radius: 6px; }
+a.soon { text-decoration: none; }
+a.soon:hover { background: var(--cyan); color: #06101f; }
 
 .hello { display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; padding: 32px; border-radius: 10px; background: var(--violet); color: #160a2b; }
 .hello h2 { color: #160a2b; font-weight: 800; font-size: 24px; letter-spacing: 2px; margin-bottom: 6px; }
